@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "privatebyte",
+  "version": "1.0.0",
+  "description": "PrivateByte MCP server and scraping skills — 46 tools covering 34 web scraping platforms (Google Maps, Yahoo Finance, CoinGecko, Polymarket, Kalshi, SEC EDGAR, GitHub, arXiv, TikTok, YouTube, Instagram, Amazon, Shopify, LinkedIn Jobs) plus VPS, Proxies, and Domains.",
+  "homepage": "https://privatebyte.com/scrapers",
+  "license": "MIT",
+  "author": {
+    "name": "PrivateByte",
+    "url": "https://privatebyte.com"
+  },
+  "keywords": [
+    "mcp",
+    "scraping",
+    "google-maps",
+    "finance",
+    "polymarket",
+    "sec-edgar",
+    "crypto",
+    "social-media",
+    "vps",
+    "proxies"
+  ]
+}
