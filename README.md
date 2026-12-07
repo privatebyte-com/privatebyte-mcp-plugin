@@ -9,7 +9,7 @@ Official [Open Plugins (Agent Plugins 1.0.0)](https://agent-plugins.org) bundle 
 ## Quick Start
 1. Install this plugin from the **Grok Build Directory** (or any Open Plugins / MCP client).
 2. Browse available scrapers (`list_scrapers`) and VPS/proxy plans (`list_products`) **keyless — no API key required**.
-3. Connect via **1-click OAuth** or create an API key at [my.privatebyte.com/scrapers](https://my.privatebyte.com/scrapers) — new verified accounts include **$0.50 in free starter scraper credit** (~1,400 scrapes, `$0` charged on failed or empty calls).
+3. Connect via **1-click OAuth** or create an API key at [my.privatebyte.com/scrapers](https://my.privatebyte.com/scrapers) — new verified accounts include **$0.10 in free starter scraper credit** (~285 scrapes, `$0` charged on failed or empty calls).
 4. Ask your agent to run any scraper (e.g., *"Use PrivateByte to pull 25 coffee shops in Austin TX from Google Maps"* or *"Run a quant brief on NVDA with live quote, SEC filings, and Form 4 insider trades"*).
 
 ## Links

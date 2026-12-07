@@ -23,4 +23,4 @@ Use the `privatebyte` MCP server (`https://mcp.privatebyte.com/mcp`) to extract 
 ## Authentication & Billing
 - Discovery tools (`list_scrapers`, `list_products`, `get_product`, `find_operation`), built-in `prompts`, and `resources` work **keyless**.
 - Connect via **1-click OAuth** or an API key from [my.privatebyte.com/scrapers](https://my.privatebyte.com/scrapers).
-- New verified accounts automatically receive **$0.50 in free starter scraper credit** (~1,400 scrapes). Pay-as-you-go starts at `$5` credit (`$0.35 / 1k` direct), with Growth (`$299/mo`, 1.2M results) and Scale (`$799/mo`, 4M results) plans; failed or empty calls cost `$0`.
+- New verified accounts automatically receive **$0.10 in free starter scraper credit** (~285 scrapes). Pay-as-you-go starts at `$5` credit (`$0.35 / 1k` direct), with Growth (`$299/mo`, 1.2M results) and Scale (`$799/mo`, 4M results) plans; failed or empty calls cost `$0`.
