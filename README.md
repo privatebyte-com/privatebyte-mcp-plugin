@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="PrivateByte privatebyte-mcp-plugin banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/standard-Open%20Plugins%201.0-111317?style=flat-square&labelColor=090a0b" alt="Open Plugins 1.0" />
+  <img src="https://img.shields.io/badge/tools-46%20MCP-111317?style=flat-square&labelColor=090a0b" alt="46 MCP Tools" />
+  <a href="https://privatebyte.com/docs"><img src="https://img.shields.io/badge/PrivateByte-Cloud%20MCP-fafafa?style=flat-square&labelColor=090a0b" alt="PrivateByte Cloud MCP" /></a>
+</p>
+
 # PrivateByte Plugin (Open Plugins Standard)
 
 Official [Open Plugins (Agent Plugins 1.0.0)](https://agent-plugins.org) bundle for **PrivateByte** — connecting coding agents (Grok Build, Cursor, Codex, Claude) to PrivateByte's **remote MCP server** (`https://mcp.privatebyte.com/mcp`, `v1.1.0`): **46 titled tools**, **5 starter prompts**, **2 live resources**, and **156 live scraping & enrichment endpoints**.
