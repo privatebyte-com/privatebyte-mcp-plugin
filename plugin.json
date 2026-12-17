@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "privatebyte",
-  "version": "1.1.0",
-  "description": "PrivateByte MCP server and scraping skills — 46 tools, 5 prompts, and 2 resources covering 39+ web scraping platforms (156 endpoints: Google Maps, Company Enrichment, Domain Intel, Web Reader, Yahoo Finance, CoinGecko, Polymarket, Kalshi, SEC EDGAR, DexScreener, DefiLlama, GLEIF, USASpending, GitHub, arXiv, TikTok, YouTube, Instagram, Amazon, Shopify, LinkedIn Jobs) plus VPS, Proxies, and Gateways.",
-  "homepage": "https://privatebyte.com/scrapers",
+  "version": "1.3.0",
+  "description": "PrivateByte Infrastructure & Data API MCP plugin — 49 titled tools, 5 prompts, and 2 resources covering 56 live Data API platforms (195 endpoints: Web Reader Pro, ATS Jobs, Google Maps Enriched Leads, Google Play, Company Enrichment, Domain Intel, Yahoo Finance, CoinGecko, Polymarket, Kalshi, SEC EDGAR, DexScreener, DefiLlama, GLEIF, USASpending, GitHub, arXiv, TikTok, YouTube, Instagram, Amazon, Shopify, LinkedIn Jobs) plus KVM VPS, Proxies, and Static IPv4 Gateways.",
+  "homepage": "https://privatebyte.com/data",
   "license": "MIT",
   "author": {
     "name": "PrivateByte",
@@ -11,8 +11,12 @@
   },
   "keywords": [
     "mcp",
+    "data-api",
     "scraping",
+    "web-reader",
     "google-maps",
+    "ats-jobs",
+    "google-play",
     "company-enrichment",
     "finance",
     "polymarket",
