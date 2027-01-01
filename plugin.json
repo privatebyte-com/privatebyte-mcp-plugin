@@ -1,29 +1,21 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "privatebyte",
-  "version": "1.3.0",
-  "description": "PrivateByte Infrastructure & Data API MCP plugin — 49 titled tools, 5 prompts, and 2 resources covering 56 live Data API platforms (195 endpoints: Web Reader Pro, ATS Jobs, Google Maps Enriched Leads, Google Play, Company Enrichment, Domain Intel, Yahoo Finance, CoinGecko, Polymarket, Kalshi, SEC EDGAR, DexScreener, DefiLlama, GLEIF, USASpending, GitHub, arXiv, TikTok, YouTube, Instagram, Amazon, Shopify, LinkedIn Jobs) plus KVM VPS, Proxies, and Static IPv4 Gateways.",
-  "homepage": "https://privatebyte.com/data",
-  "license": "MIT",
+  "version": "2.0.0",
+  "description": "Compare PrivateByte plans and inspect your servers, resource usage, backups, snapshots and invoices with read-only access.",
   "author": {
-    "name": "PrivateByte",
-    "url": "https://privatebyte.com"
+    "name": "PrivateByte Ltd",
+    "email": "support@privatebyte.com"
   },
+  "homepage": "https://privatebyte.com",
+  "repository": "https://github.com/privatebyte-com/privatebyte-mcp-plugin",
+  "license": "MIT",
   "keywords": [
-    "mcp",
-    "data-api",
-    "scraping",
-    "web-reader",
-    "google-maps",
-    "ats-jobs",
-    "google-play",
-    "company-enrichment",
-    "finance",
-    "polymarket",
-    "sec-edgar",
-    "crypto",
-    "social-media",
+    "cloud",
     "vps",
-    "proxies"
+    "infrastructure",
+    "monitoring",
+    "backups",
+    "billing"
   ]
 }

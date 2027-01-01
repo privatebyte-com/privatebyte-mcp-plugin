@@ -1,20 +1,42 @@
-# PrivateByte Plugin (Open Plugins Standard)
+# PrivateByte
 
-Official [Open Plugins (Agent Plugins 1.0.0)](https://agent-plugins.org) bundle for **PrivateByte** — connecting coding agents (Grok Build, Cursor, Codex, Claude) to PrivateByte's **remote MCP server** (`https://mcp.privatebyte.com/mcp`, `v1.3.0`): **49 titled tools**, **5 starter prompts**, **2 live resources**, and **195 live Data API endpoints across 56 platforms**.
+> **Release candidate.** Public rollout is pending. Do not connect an account until the server lists exactly the 13 tools below and requests read-only access.
 
-## What's Included
-- **`mcp.json`** — Remote Streamable HTTP MCP connector (`https://mcp.privatebyte.com/mcp`) with RFC 9728 OAuth 2.1 discovery & keyless catalog tools (`list_data_apis`, `list_products`, `get_product`, `find_operation`)
-- **`skills/privatebyte-scrapers/SKILL.md`** — Agent skill for `list_data_apis`, `run_data_api`, and `unlock_url` across Web Reader Pro (`markdown`, `map`, `crawl`, `contacts`), ATS Jobs (`greenhouse`, `lever`, `ashby`, `remoteok`, `remotive`), Google Maps Enriched Leads (`leads`, `search`, `autocomplete`), Google Play Store, Company Enrichment, Domain Intel, GLEIF LEI, USASpending, Yahoo Finance, CoinGecko, Polymarket, Kalshi, SEC EDGAR, DexScreener, DefiLlama, GitHub, Hugging Face, arXiv, ClinicalTrials.gov, Substack, Podcasts, TikTok, YouTube, Instagram, Amazon, Shopify, LinkedIn Jobs, and more
+Compare VPS plans, check a server’s resource usage or find the latest completed backup from your AI client. The plugin connects to PrivateByte over HTTPS. Version 2 targets 13 read-only tools.
 
-## Quick Start
-1. Install this plugin from your Open Plugins / MCP directory or connect `https://mcp.privatebyte.com/mcp`.
-2. Browse available Data APIs (`list_data_apis`) and VPS/proxy plans (`list_products`) **keyless — no API key required**.
-3. Connect via **1-click OAuth 2.1** or create a Data API key (`pbs_...`) at [my.privatebyte.com/data](https://my.privatebyte.com/data) — new verified accounts include **$0.10 in free starter credit** (`$0` charged on failed or empty calls).
-4. Ask your agent to call `run_data_api` (e.g., *"Use PrivateByte to pull 10 dental clinics in Austin TX with emails via `google_maps/leads`"* or *"Fetch open engineering roles at Stripe via `ats_jobs/greenhouse`"*).
+## Connect
 
-## Links
-- Data APIs & Pricing: [privatebyte.com/data](https://privatebyte.com/data)
-- Machine-Readable Catalog: [my.privatebyte.com/api/v1/data](https://my.privatebyte.com/api/v1/data)
-- Client Portal & API Keys: [my.privatebyte.com/data](https://my.privatebyte.com/data)
-- Remote MCP Endpoint: `https://mcp.privatebyte.com/mcp`
-- MCP Server Card: `https://mcp.privatebyte.com/.well-known/mcp/server-card.json`
+Install the plugin from this repository in a supported client or add a remote MCP server with the following settings.
+
+| Setting | Value |
+| --- | --- |
+| Name | PrivateByte |
+| URL | `https://mcp.privatebyte.com/store` |
+| Transport | Streamable HTTP |
+| Sign-in | OAuth with PKCE for account information |
+
+The server allows public catalog searches without a PrivateByte account. Some clients request OAuth during connection. For account questions, follow the client's sign-in link. Review the permissions before accepting. Only account, server and billing reads are needed. Cancel if asked for write permissions. Do not paste account credentials into a conversation. You can revoke a connection in [Account → API keys](https://my.privatebyte.com/account/api-keys).
+
+## Try it
+
+- Compare PrivateByte VPS plans in the UK and Netherlands. Show stock and monthly prices.
+- Which of my servers have a completed backup? Show the newest one for each server.
+- Summarize CPU and memory use for my server over the last 24 hours.
+- List my unpaid invoices and group the totals by currency.
+
+## Available tools
+
+| Purpose | Tools |
+| --- | --- |
+| Public catalog | `list_products`, `get_product`, `list_data_apis` |
+| Account and server inventory | `whoami`, `list_servers`, `get_server`, `list_ssh_keys` |
+| Operations and recovery status | `get_operation`, `server_usage`, `list_backups`, `list_snapshots` |
+| Billing | `get_balance`, `list_invoices` |
+
+The plugin cannot buy services, pay invoices, change server state, restore backups, reset passwords or run paid data queries. It is free to use. Account results depend on the services you already have.
+
+## Privacy Policy
+
+PrivateByte processes requests sent to the hosted server. Account results can include server names, IP addresses, usage and billing information. Only connect a trusted client and review its own data handling terms. See [PrivateByte’s privacy policy](https://privatebyte.com/legal/privacy-policy) and [terms of service](https://privatebyte.com/legal/terms-of-service).
+
+[Support](https://privatebyte.com/contact) · [API documentation](https://privatebyte.com/docs/api#mcp) · [MIT license](LICENSE)

@@ -1,0 +1,16 @@
+{
+  "name": "privatebyte",
+  "version": "2.0.0",
+  "description": "Compare PrivateByte plans and inspect your servers, resource usage, backups, snapshots and invoices with read-only access.",
+  "displayName": "PrivateByte",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "PrivateByte Ltd",
+    "email": "support@privatebyte.com"
+  },
+  "suggestedPrompts": [
+    "Compare available PrivateByte VPS plans by region.",
+    "Which of my servers have recent backups?",
+    "Summarize my unpaid PrivateByte invoices."
+  ]
+}
